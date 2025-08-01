@@ -17,7 +17,8 @@
 
 | パラメータ名 | データ型  | バックでの受け取り方| 説明 |
 |--------------|----------|----------|------|
-| searchTerm | `String`  | model.addAttribute(...)| 検索条件（ユーザーID） |
+| searchTerm | `String`
+  | model.addAttribute(...)| 検索条件（ユーザーID） |
 
 ### POST `/buddy/add` (BuddyController)
 
