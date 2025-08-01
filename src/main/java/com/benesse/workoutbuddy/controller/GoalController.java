@@ -21,7 +21,7 @@ public class GoalController {
 	 */
 	public String showGoalSettingForm(Model model) {
 		model.addAttribute("goalDto", new EditedGoalDto());
-		return "goal/set";
+		return "goal/set-goal";
 	}
 	
 	@PostMapping("goal/set")
@@ -41,7 +41,7 @@ public class GoalController {
 		//    	エラー時にリダイレクト
 		if (bindingResult.hasErrors()) {
 			System.out.println("ああああああ");
-			return "goal/set";
+			return "goal/set-goal";
 		}
 		
 		//    	セッションに格納されているID(DB内の過去目標論理削除用)と目標設定Dtoを受け取りながらサービスの目標設定メソッドたたき
@@ -52,7 +52,7 @@ public class GoalController {
 			model.addAttribute("error", "エラーが発生しました。");
 			e.printStackTrace();
 			System.out.println("いいいいい");
-			return "goal/set";
+			return "goal/set-goal";
 		}
 		System.out.println("ううううう");
 		//    	登録完了後はホーム画面遷移
