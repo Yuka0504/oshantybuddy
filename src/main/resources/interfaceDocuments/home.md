@@ -4,8 +4,8 @@
 
 | 区分 | ファイル名 | 説明 |
 |------|--------------------------|------|
-| HTML | `detail.html` | ユーザー詳細画面 |
-| Controller | `UpdateController.java`<br>`InsertController.java`| ユーザー情報の表示・更新を制御する |
+| HTML | `home.html` | ホーム画面 |
+| Controller | `HomeController.java`<br>`BuddyController.java`<br>`WorkoutController.java`<br>`GoalController.java`<br>`RecordController.java`<br>`NotificationController.java`| 画面の表示および遷移 |
 
 ---
 
@@ -13,21 +13,7 @@
 
 ## 2. フロント → バック パラメータ
 
-### POST `/user/update` (UpdateController)
-
-| パラメータ名 | データ型  | バックでの受け取り方| 説明 |
-|--------------|----------|----------|------|
-| id | Long  | @PathVariable| ユーザーID |
-| name | String |@PathVariable| 氏名 |
-| email | String  |@RequestParam| メールアドレス |
-
-### POST `/user/insert` (InsertController)
-
-| パラメータ名 | データ型  | バックでの受け取り方| 説明 |
-|--------------|----------|----------|------|
-| id | Long  | @PathVariable| ユーザーID |
-| name | String |@PathVariable| 氏名 |
-| email | String  |@RequestParam| メールアドレス |
+### なし
 
 
 
@@ -37,7 +23,16 @@
 
 | パラメータ名 | データ型 | バックでの渡し方  | 説明 |
 |--------|----------|-----------------|------|
-| user | `UserDto` | `model.addAttribute(...)` | ユーザー情報 |
-| successMessage | `String` | `model.addAttribute(...)` | 更新成功メッセージなど |
+| userName | `String` | `model.addAttribute(...)` | ユーザーの名前 |
+| progress | `ProgressDto` | `model.addAttribute(...)` | ユーザーの進捗状況 |
+| buddyName | `String` | `model.addAttribute(...)` | バディの名前 |
+| buddyProgress | `ProgressDto` | `model.addAttribute(...)` | バディ進捗状況 |
+
+## 4.progressDtoについて
+#### フィールド一覧
+- completedWorkouts
+    - 進捗のパーセンテージ
+- userName
+    - 励ましのメッセージ
 
 ---
