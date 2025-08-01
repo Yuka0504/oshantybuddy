@@ -36,7 +36,7 @@ public class BuddyController {
             model.addAttribute("searchTerm", "");
         }
         
-        return "buddy/editedlist";
+        return "buddy/list";
     }
     
     /**
@@ -46,7 +46,7 @@ public class BuddyController {
      */
     @GetMapping("")
     public String displayAddBuddy(Model model) {
-        return "buddy/editedlist";
+        return "buddy/list";
     }
     
     /**
@@ -64,6 +64,6 @@ public class BuddyController {
         // 成功メッセージを設定
         model.addAttribute("successMessage", "バディを追加しました");
                    
-        return "buddy/editedlist";
+        return "buddy/list";
     }
 } 
