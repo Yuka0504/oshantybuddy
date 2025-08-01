@@ -25,8 +25,8 @@
 |--------|----------|-----------------|------|
 | userName | `String` | `model.addAttribute(...)` | ユーザーの名前 |
 | progress | `ProgressDto` | `model.addAttribute(...)` | ユーザーの進捗状況 |
-| buddyName | `String` | `model.addAttribute(...)` | バディの名前 |
-| buddyProgress | `ProgressDto` | `model.addAttribute(...)` | バディ進捗状況 |
+| buddyNames | `List<String>` | `model.addAttribute(...)` | バディの名前 |
+| buddyProgresses | `List<ProgressDto>` | `model.addAttribute(...)` | バディ進捗状況 |
 
 ## 4.progressDtoについて
 #### フィールド一覧

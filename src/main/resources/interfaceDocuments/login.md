@@ -4,8 +4,8 @@
 
 | 区分 | ファイル名 | 説明 |
 |------|--------------------------|------|
-| HTML | `detail.html` | ユーザー詳細画面 |
-| Controller | `UpdateController.java`<br>`InsertController.java`| ユーザー情報の表示・更新を制御する |
+| HTML | `login.html` | ログイン画面 |
+| Controller | `AuthController.java`| ログインする |
 
 ---
 
@@ -13,21 +13,12 @@
 
 ## 2. フロント → バック パラメータ
 
-### POST `/user/update` (UpdateController)
+### POST `/login` (AuthController)
 
 | パラメータ名 | データ型  | バックでの受け取り方| 説明 |
 |--------------|----------|----------|------|
-| id | Long  | @PathVariable| ユーザーID |
-| name | String |@PathVariable| 氏名 |
-| email | String  |@RequestParam| メールアドレス |
-
-### POST `/user/insert` (InsertController)
-
-| パラメータ名 | データ型  | バックでの受け取り方| 説明 |
-|--------------|----------|----------|------|
-| id | Long  | @PathVariable| ユーザーID |
-| name | String |@PathVariable| 氏名 |
-| email | String  |@RequestParam| メールアドレス |
+| userId | String  |@RequestParam| ユーザーID |
+| password | String |@RequestParam| パスワード |
 
 
 
@@ -35,9 +26,6 @@
 
 ## 3. バック → フロント パラメータ
 
-| パラメータ名 | データ型 | バックでの渡し方  | 説明 |
-|--------|----------|-----------------|------|
-| user | `UserDto` | `model.addAttribute(...)` | ユーザー情報 |
-| successMessage | `String` | `model.addAttribute(...)` | 更新成功メッセージなど |
+なし　
 
 ---
