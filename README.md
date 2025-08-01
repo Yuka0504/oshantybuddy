@@ -1,0 +1,2 @@
+# oshantybuddy2
+おシャンティ
